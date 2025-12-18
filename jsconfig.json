@@ -1,0 +1,17 @@
+{
+    "compilerOptions": {
+        "moduleResolution": "Node",
+        "jsx": "react-jsx",
+        "baseUrl": "./",
+        "paths": {
+            "@/*": ["src/*"],
+            "@components/*": ["src/components/*"],
+            "@pages/*": ["src/pages/*"],
+            "@utils/*": ["src/utils/*"],
+            "@api/*": ["src/api/*"],
+            "@assets/*": ["src/assets/*"]
+        }
+    },
+    "include": ["src/**/*", "jsconfig.json"],
+    "exclude": ["node_modules", "dist", "build"]
+}
